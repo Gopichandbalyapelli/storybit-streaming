@@ -9,7 +9,7 @@ export default async function Home() {
 
   return (
     <main className="min-h-screen bg-black text-white">
-      <Header />
+      <Header/>
       {hero && <HeroBanner movie={hero} />}
       <div className="px-6 pt-10 space-y-8">
         <MovieRow movies={popular} categoryTitle="Popular Movies" />
